@@ -2,7 +2,7 @@ import 'asset.dart';
 
 void main(List<String> args) {
   // Soal 1: Masukkan URL Github
-  print("Link Github: https://github.com/username/repository_tugas");
+  print("Link Github: https://github.com/jkstar6/Tugas1_123230075");
 
   // Soal 2
   
