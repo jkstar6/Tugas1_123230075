@@ -2,12 +2,11 @@ class Asset {
   // Variabel
   String name; // Public
   String type; // Public
-  int _size;   // Private (ditandai dengan underscore)
+  int _size; // Private
 
   // Constructor
   Asset(this.name, this.type, this._size);
 
-  // Fungsi Public untuk mengambil value dari Size (karena _size private)
   int getSize() {
     return _size;
   }
